@@ -1,0 +1,32 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Operating system
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Training logs
+logs/
+*_logs/
+*_logs_v*/
+
+# Model checkpoints and replay buffers
+/models/*
+!/models/champion.zip
+*.pkl
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.tmp
+*.bak
